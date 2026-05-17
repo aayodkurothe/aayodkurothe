@@ -51,13 +51,13 @@ Worked on logic building, algorithms, and problem-solving programs using C.
 ## 🌐 Connect With Me
 
 <p align="left">
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN">
+  <a href="https://linkedin.com/in/aayod-kurothe">
     <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
   </a>
   
-  <a href="mailto:YOUR_EMAIL@gmail.com">
+  <a href="mailto:aayodkurothe2@gmail.com">
     <img src="https://img.shields.io/badge/Email-red?style=for-the-badge&logo=gmail"/>
-  </a>
+</a>
 </p>
 
 ---
